@@ -2,10 +2,10 @@
   "schema": 1,
   "releases": [
     {
-      "version": "5.3.6",
-      "tag": "v5.3.6",
+      "version": "5.3.7",
+      "tag": "v5.3.7",
       "prerelease": false,
-      "size": 74812508,
+      "size": 74815255,
       "notes": ""
     }
   ]
