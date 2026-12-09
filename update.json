@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "releases": [
+    {
+      "version": "5.3.6",
+      "tag": "v5.3.6",
+      "prerelease": false,
+      "size": 74812508,
+      "notes": ""
+    }
+  ]
+}
